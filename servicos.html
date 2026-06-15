@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossos Serviços | Polivideo</title>
+    <meta name="description" content="Conheça os serviços especializados de fotografia, produção de vídeo institucional, cobertura de eventos e digitalização realizados pela Polivideo.">
+    
+    <!-- Google Fonts: Montserrat & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Estilos específicos para a página de serviços para garantir o tema Black/White/Red */
+        .page-header {
+            padding: 10rem 0 6rem;
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-family: var(--font-heading);
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .page-header h1 span {
+            color: var(--secondary-color);
+        }
+        
+        .page-header p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            color: #ccc;
+        }
+        
+        .detailed-services {
+            padding: 8rem 0;
+            background-color: var(--white);
+        }
+
+        .service-row {
+            display: flex;
+            align-items: center;
+            gap: 5rem;
+            margin-bottom: 8rem;
+        }
+
+        .service-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .service-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .service-visual {
+            flex: 1;
+            position: relative;
+        }
+
+        .service-visual img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transition: var(--transition);
+        }
+
+        .service-row:hover .service-visual img {
+            transform: scale(1.02);
+        }
+
+        .service-info {
+            flex: 1;
+        }
+
+        .service-info h2 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-info p {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .service-info ul {
+            margin-bottom: 2.5rem;
+        }
+
+        .service-info ul li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            color: var(--text-color);
+            font-weight: 500;
+        }
+
+        .service-info ul li i {
+            color: var(--secondary-color);
+            margin-top: 0.3rem;
+        }
+
+        /* Seção Benefícios */
+        .benefits {
+            background-color: #111;
+            color: var(--white);
+            padding: 8rem 0;
+        }
+
+        .benefits .section-title h2 {
+            color: var(--white);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-top: 5rem;
+        }
+
+        .benefit-card {
+            background-color: #1a1a1a;
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid #333;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--secondary-color);
+        }
+
+        .benefit-card i {
+            font-size: 3.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 2rem;
+        }
+
+        .benefit-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .benefit-card p {
+            color: #aaa;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 900px) {
+            .service-row, .service-row:nth-child(even) {
+                flex-direction: column;
+                text-align: center;
+                gap: 3rem;
+            }
+            .service-info ul li {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegação -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="logo-dark.png" alt="Polivideo Logo" class="nav-logo-img"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#equipe">Quem Somos</a></li>
+                <li><a href="servicos.html" class="active">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cabeçalho da Página -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Nossos <span>serviços</span></h1>
+            <p>Excelência técnica e olhar artístico em cada detalhe. Conheça como a Polivideo pode transformar seu projeto em uma experiência memorável.</p>
+        </div>
+    </header>
+
+    <!-- Serviços Detalhados -->
+    <section class="detailed-services">
+        <div class="container">
+            
+            <!-- Eventos -->
+            <div class="service-row">
+                <div class="service-visual">
+                    <img src="eventos-sociais-corporativos.png" alt="Eventos sociais e corporativos">
+                </div>
+                <div class="service-info">
+                    <h2>Eventos sociais e corporativos</h2>
+                    <p>Capturamos a essência do seu evento com discrição e profissionalismo. Seja um casamento, aniversário ou congresso corporativo, garantimos registros que eternizam cada detalhe.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Filmagem com múltiplas câmeras 4K.</li>
+                        <li><i class="fas fa-check-circle"></i> Iluminação cenográfica e captação de áudio limpa.</li>
+                        <li><i class="fas fa-check-circle"></i> Edição dinâmica e entrega rápida.</li>
+                        <li><i class="fas fa-check-circle"></i> Cobertura fotográfica completa em alta resolução.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Institucional -->
+            <div class="service-row">
+                <div class="service-visual">
+                    <img src="conteudo-institucional.jpg" alt="Conteúdo institucional">
+                </div>
+                <div class="service-info">
+                    <h2>Conteúdo institucional</h2>
+                    <p>Fortaleça a imagem da sua empresa com vídeos de alta qualidade que comunicam seus valores. Dispomos também de estrutura própria para aluguel de estúdio para podcasts e gravações em vídeo no chroma-key (tela verde).</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Roteirização estratégica, interviews e depoimentos profissionais.</li>
+                        <li><i class="fas fa-check-circle"></i> Aluguel de estúdio para podcast estruturado com isolamento acústico e microfones.</li>
+                        <li><i class="fas fa-check-circle"></i> Gravações em vídeo no chroma-key com iluminação dedicada.</li>
+                        <li><i class="fas fa-check-circle"></i> Captação de imagens aéreas (Drone) e edição profissional.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Ensaios Fotográficos -->
+            <div class="service-row">
+                <div class="service-visual">
+                    <img src="ensaios-fotograficos.jpg" alt="Ensaios fotográficos">
+                </div>
+                <div class="service-info">
+                    <h2>Ensaios fotográficos</h2>
+                    <p>Sessões fotográficas profissionais com total flexibilidade. Realizamos ensaios em nosso estúdio próprio, ao ar livre ou em outras locações de sua preferência, garantindo a iluminação e o enquadramento ideais. Também disponibilizamos o aluguel do nosso estúdio fotográfico equipado.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Ensaios realizados em estúdio, ao ar livre ou em outras locações externas.</li>
+                        <li><i class="fas fa-check-circle"></i> Aluguel de estúdio fotográfico completo (fundo infinito, flashes e rebatedores).</li>
+                        <li><i class="fas fa-check-circle"></i> Retratos corporativos, posicionamento de imagem e moda.</li>
+                        <li><i class="fas fa-check-circle"></i> Fotografia de produtos para e-commerce e catálogos.</li>
+                        <li><i class="fas fa-check-circle"></i> Tratamento digital e pós-produção avançados.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Digitalização -->
+            <div class="service-row">
+                <div class="service-visual">
+                    <img src="digitalizacao-acervos.jpg" alt="Digitalização de acervos">
+                </div>
+                <div class="service-info">
+                    <h2>Digitalização de acervos</h2>
+                    <p>Resgate suas memórias de fitas analógicas, fotos, slides, CDs e DVDs, e preserve-as para as futuras gerações com tecnologia de conversão digital.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Conversão de fotos, slides e negativos de película.</li>
+                        <li><i class="fas fa-check-circle"></i> Conversão de fitas de vídeo (VHS, VHS-C, MiniDV, 8mm, etc).</li>
+                        <li><i class="fas fa-check-circle"></i> Extração e preservação de conteúdo de CDs e DVDs.</li>
+                        <li><i class="fas fa-check-circle"></i> Restauração de cor, imagem e áudio básico.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Botão único no fim da página de serviços -->
+            <div class="services-cta" style="text-align: center; margin-top: 5rem;">
+                <a href="https://wa.me/5514997720770?text=Ol%C3%A1%2C%20entrei%20em%20contato%20para%20realizar%20um%20or%C3%A7amento%21" class="btn btn-primary" target="_blank" style="padding: 1.2rem 3.5rem; font-size: 1.2rem;">Solicitar orçamento</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Por que nós? -->
+    <section class="benefits">
+        <div class="container">
+            <div class="section-title" style="text-align: center;">
+                <h2>A diferença da <span>experiência</span></h2>
+                <p style="color: var(--white);">Por que escolher a Polivideo para seu próximo grande projeto?</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <i class="fas fa-history"></i>
+                    <h3>Tradição local</h3>
+                    <p>Desde 1986 em Bauru, conhecemos as nuances do mercado regional e nacional, construindo uma reputação baseada na confiança e qualidade.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-microchip"></i>
+                    <h3>Equipamento próprio</h3>
+                    <p>Investimos constantemente em tecnologia para oferecer resultados superiores em captação e digitalização.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-user-check"></i>
+                    <h3>Atendimento Mara e Xiko</h3>
+                    <p>Um serviço personalizado do começo ao fim. Você trata diretamente com os especialistas que executarão seu projeto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <img src="logo-light.png" alt="Polivideo Logo" class="footer-logo-img">
+                </div>
+                <p>Especialistas em eternizar momentos e profissionalizar sua imagem através do audiovisual.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Araújo Leite, 19-05 Centro<br>Bauru, SP - CEP: 17015-341</p>
+                <p><i class="fas fa-phone"></i> (14) 99772-0770</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/polivideoprodutora/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@polivideotv" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Polivideo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp -->
+    <a href="https://wa.me/5514997720770?text=Ol%C3%A1%2C%20entrei%20em%20contato%20para%20realizar%20um%20or%C3%A7amento%21" class="whatsapp-float" target="_blank" aria-label="Falar conosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Navbar logic removed as it's now fixed white via CSS
+    </script>
+</body>
+</html>
